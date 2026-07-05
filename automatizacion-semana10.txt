@@ -1,18 +1,25 @@
-1. ¿Qué evento activa el flujo?
+Integración propuesta de Telegram como herramienta de apoyo para activación comunitaria y seguimiento no sensible
 
-El flujo se activa cuando un usuario inicia el proceso manualmente desde n8n o cuando se registra una nueva actividad comunitaria que requiere enviar una notificación.
+Objetivo:
+Implementar Telegram como canal de apoyo para movilizar a la comunidad, difundir actividades y hacer seguimiento de manera segura, sin compartir información sensible.
 
-2. ¿Qué mensaje se enviaría a Telegram?
+Cómo se usaría Telegram:
+1. Se crea un bot de Telegram para recibir y enviar mensajes de apoyo comunitario.
+2. El bot puede publicar convocatorias, recordatorios y actualizaciones sobre actividades.
+3. Los coordinadores pueden usar Telegram para informar a la comunidad de forma rápida y organizada.
+4. El seguimiento se centra en acciones generales, estados de participación y recordatorios, no en datos privados.
 
-Mensaje de ejemplo:
+Ejemplo de uso:
+¡Hola comunidad! Este sábado a las 9:00 a. m. realizaremos una jornada de limpieza en el parque del barrio. Tu participación es muy importante.
 
-¡Hola! Te informamos que este sábado a las 9:00 a. m. se realizará una jornada de limpieza en el parque del barrio. ¡Te esperamos!
+Información que no debe compartirse:
+- Datos personales como identificación, dirección o teléfono.
+- Información médica o de salud.
+- Contraseñas, códigos de acceso o datos bancarios.
+- Cualquier dato que comprometa la privacidad de las personas.
 
-3. ¿Qué información no debería enviarse por seguridad?
-
-No se debe enviar información sensible o privada, como:
-
-Datos personales (número de identificación, dirección o teléfono).
-Información médica o de salud.
-Contraseñas, códigos de acceso o datos bancarios.
-Cualquier información confidencial que pueda afectar la privacidad o seguridad de las personas.
+Beneficios esperados:
+- Mayor alcance y activación comunitaria.
+- Comunicación ágil y directa con los participantes.
+- Seguimiento simple de actividades y recordatorios.
+- Uso responsable de la información, respetando la privacidad.
