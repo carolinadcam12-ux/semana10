@@ -1,0 +1,18 @@
+1. ¿Qué 2 tareas del backlog harías primero?
+
+Las dos primeras tareas que realizaría son:
+
+Crear el bot en Telegram.
+Configurar n8n para conectarlo con el bot y automatizar el envío de mensajes.
+2. ¿Por qué son las más importantes?
+
+Son las más importantes porque constituyen la base del proyecto. Sin el bot de Telegram no existe un canal para comunicarse con la comunidad, y sin la configuración de n8n no es posible automatizar el envío de mensajes. Completar estas tareas permite comenzar a realizar pruebas y continuar con el resto del desarrollo.
+
+3. ¿Qué significa para ti que una tarea esté “terminada”?
+
+Para mí, una tarea está terminada cuando cumple completamente el objetivo para el que fue creada, ha sido probada y funciona correctamente, sin presentar errores. Además, debe estar documentada y lista para que el equipo pueda utilizarla o continuar con la siguiente etapa del proyecto.
+Una tarea se considera terminada cuando cumple con estos criterios:
+
+Funciona correctamente y cumple el objetivo propuesto.
+Fue probada para verificar que no presenta errores.
+Quedó registrada (por ejemplo, en Git o en el historial del proyecto) para que el equipo pueda hacer seguimiento a los cambios.

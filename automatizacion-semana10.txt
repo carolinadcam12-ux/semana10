@@ -1,0 +1,18 @@
+1. ¿Qué evento activa el flujo?
+
+El flujo se activa cuando un usuario inicia el proceso manualmente desde n8n o cuando se registra una nueva actividad comunitaria que requiere enviar una notificación.
+
+2. ¿Qué mensaje se enviaría a Telegram?
+
+Mensaje de ejemplo:
+
+¡Hola! Te informamos que este sábado a las 9:00 a. m. se realizará una jornada de limpieza en el parque del barrio. ¡Te esperamos!
+
+3. ¿Qué información no debería enviarse por seguridad?
+
+No se debe enviar información sensible o privada, como:
+
+Datos personales (número de identificación, dirección o teléfono).
+Información médica o de salud.
+Contraseñas, códigos de acceso o datos bancarios.
+Cualquier información confidencial que pueda afectar la privacidad o seguridad de las personas.
